@@ -12,13 +12,23 @@ This project implements an open-source SIEM solution for centralized security mo
 | Linux  | Hosting and endpoint monitoring
 
 ## System Architecture
-This Project is setup on Virtalbox usong three machines
+This Project is setup on Virtalbox using three machines
 | Machine | OS |Purpose
 |---------|----|-------
 | SIEM | Ubuntu - 26.01.1 | Wazuh Server
 | SIEM-agent | Ubuntu - 26.01.1| Wazuh agent , Suricata and Yara
 | Attacker | Kali | Attack box to attack Attack SIEM-agent
 ## Key Features
+Centralized security log management
+Real-time network intrusion detection
+Malware detection using YARA rules
+File integrity monitoring
+Security event correlation
+Threat hunting
+Security dashboards
+Incident investigation
+MITRE ATT&CK mapping
+Automated security alerting
 
 ## Setup
 
