@@ -4,7 +4,7 @@ This project implements an open-source SIEM solution for centralized security mo
 
 ## Technologies
 | Technologies      |Purpose
-| :---        |    :----:   
+| :---        |    :----  
 | Wazuh      | SIEM, log collection, security monitoring, and alert correlation      
 | Suricata   | Network intrusion detection (IDS)
 | YARA   |Malware detection using pattern-matching rules
@@ -15,8 +15,8 @@ This project implements an open-source SIEM solution for centralized security mo
 This Project is setup on Virtalbox usong three machines
 | Machine | OS |Purpose
 |---------|----|-------
-| SIEM | Ubuntu | Wazuh Server
-| SIEM-agent | Ubuntu | Wazuh agent , Suricata and yara
+| SIEM | Ubuntu - 26.01.1 | Wazuh Server
+| SIEM-agent | Ubuntu - 26.01.1| Wazuh agent , Suricata and Yara
 | Attacker | Kali | Attack box to attack Attack SIEM-agent
 ## Key Features
 
