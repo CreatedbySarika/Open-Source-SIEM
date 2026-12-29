@@ -1,5 +1,12 @@
 # Open-Source-SIEM
 
-This Open Source SIEM is build on Wazuh architecture which has been integrated with Suricate which detects threat and protects the user assets
+This project implements an open-source SIEM solution for centralized security monitoring, network intrusion detection, malware identification, and security event analysis.
 
-## SetUp
+## Technologies
+| Technologies      |Purpose
+| :---        |    :----:   
+| Wazuh      | SIEM, log collection, security monitoring, and alert correlation      
+| Suricata   | Network intrusion detection (IDS)
+| YARA   |Malware detection using pattern-matching rules
+| OpenSearch   | Security event indexing, storage, and searching
+| Linux  | Hosting and endpoint monitoring
