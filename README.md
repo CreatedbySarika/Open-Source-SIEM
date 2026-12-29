@@ -19,16 +19,15 @@ This Project is setup on Virtalbox using three machines
 | SIEM-agent | Ubuntu - 26.01.1| Wazuh agent , Suricata and Yara
 | Attacker | Kali | Attack box to attack Attack SIEM-agent
 ## Key Features
-Centralized security log management
-Real-time network intrusion detection
-Malware detection using YARA rules
-File integrity monitoring
-Security event correlation
-Threat hunting
-Security dashboards
-Incident investigation
-MITRE ATT&CK mapping
-Automated security alerting
+<ol>
+  <li>Centralized security log management</li>
+  <li>Real-time network intrusion detection</li>
+  <li>Malware detection using YARA rules</li>
+  <li>File integrity monitoring</li>
+  <li>Threat hunting</li>
+  <li>MITRE ATT&CK mapping</li>
+  <li>Automated security alerting</li>
+</ol>
 
 ## Setup
 
