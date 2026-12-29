@@ -10,3 +10,19 @@ This project implements an open-source SIEM solution for centralized security mo
 | YARA   |Malware detection using pattern-matching rules
 | OpenSearch   | Security event indexing, storage, and searching
 | Linux  | Hosting and endpoint monitoring
+
+## System Architecture
+
+## Key Features
+
+## Setup
+
+### Wazuh
+
+### Suricata
+
+### Yara
+
+### OpenSearch
+
+## Testing and validation
