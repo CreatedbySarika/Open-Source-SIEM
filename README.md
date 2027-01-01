@@ -51,3 +51,5 @@ The agent is configured with the IP address of VM1 (Wazuh Manager) to establish 
 
 ## Testing and validation
 ## References
+[wazuh server setup]<https://documentation.wazuh.com/current/installation-guide/wazuh-manager/index.html>
+[wazuh-agent-setup]<https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-linux.html>
