@@ -35,13 +35,13 @@ This Project is setup on Virtalbox using three machines
 ### Wazuh
 VM1: Wazuh Manager (Server)
 
-*Hosts the Wazuh server, which is responsible for collecting and analyzing security events.
-*Hosts the Wazuh Dashboard, providing a web-based interface for monitoring security alerts and managing the environment.
+* Hosts the Wazuh server, which is responsible for collecting and analyzing security events.
+* Hosts the Wazuh Dashboard, providing a web-based interface for monitoring security alerts and managing the environment.
 
 VM2: Wazuh Agent (Endpoint)
 
-*Runs the Wazuh agent to monitor system activities and collect security-related data.
-*The agent is configured with the IP address of VM1 (Wazuh Manager) to establish communication and forward security events for analysis.
+* Runs the Wazuh agent to monitor system activities and collect security-related data.
+* The agent is configured with the IP address of VM1 (Wazuh Manager) to establish communication and forward security events for analysis.
 
 ### Suricata
 
@@ -51,5 +51,5 @@ VM2: Wazuh Agent (Endpoint)
 
 ## Testing and validation
 ## References
-*[wazuh server setup](https://documentation.wazuh.com/current/installation-guide/wazuh-manager/index.html)  
-*[wazuh-agent-setup](https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-linux.html)
+* [wazuh server setup](https://documentation.wazuh.com/current/installation-guide/wazuh-manager/index.html)  
+* [wazuh-agent-setup](https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-linux.html)
