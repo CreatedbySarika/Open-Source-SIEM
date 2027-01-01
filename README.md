@@ -20,15 +20,12 @@ This Project is setup on Virtalbox using three machines
 | Attacker | Kali | Attack box to attack Attack SIEM-agent
 ## Key Features
 1. Centralized security log management
-<ol>
-  
-  <li>Real-time network intrusion detection</li>
-  <li>Malware detection using YARA rules</li>
-  <li>File integrity monitoring</li>
-  <li>Threat hunting</li>
-  <li>MITRE ATT&CK mapping</li>
-  <li>Automated security alerting</li>
-</ol>
+2. Real-time network intrusion detection
+3. Malware detection using YARA rules
+4. File integrity monitoring
+5. Threat hunting
+6. MITRE ATT&CK mapping
+7. Automated security alerting
 
 ## Setup
 
@@ -46,9 +43,13 @@ VM2: Wazuh Agent (Endpoint)
 
 ### Suricata
 
+
 ### Yara
 
 ### OpenSearch
+* Wazuh comes with an OpenSearch-based indexing component, so we can easily search, filter, and analyze security logs through the Wazuh Dashboard without installing OpenSearch separately.
+* Wazuh Indexer is build on OpenSearch
+
 
 ## Testing and validation
 ## References
